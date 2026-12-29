@@ -291,6 +291,8 @@ def main(argv=None):
     p.add_argument("--out", type=Path, default=Path("assets"))
     p.add_argument("--projects", type=Path, default=Path("assets/projects.json"),
                    help="repos to render cards for, with description overrides")
+    p.add_argument("--no-contributions", action="store_true",
+                   help="leave the contribution and streak tiles off the stat card")
     args = p.parse_args(argv)
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -312,13 +314,13 @@ def main(argv=None):
              ("Public repos", f"{user['public_repos']:,}"),
              ("Followers", f"{user['followers']:,}")]
 
-    contrib = fetch_contributions(args.user, token)
+    contrib = None if args.no_contributions else fetch_contributions(args.user, token)
     if contrib:
         total, current, longest = contrib
         tiles += [("Contributions (1y)", f"{total:,}"),
                   ("Current streak", f"{current:,}"),
                   ("Longest streak", f"{longest:,}")]
-    else:
+    elif not args.no_contributions:
         print("  note: no usable token, skipping contribution tiles", file=sys.stderr)
 
     for theme in ("dark", "light"):
