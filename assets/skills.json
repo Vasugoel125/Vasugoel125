@@ -1,0 +1,13 @@
+{
+  "title": "Skill Radar",
+  "_comment": "Self-rated, 0-100. Edit the numbers to taste; the Charts workflow redraws the radar on push.",
+  "axes": [
+    { "label": "Mobile automation", "value": 90 },
+    { "label": "Web automation",    "value": 85 },
+    { "label": "API testing",       "value": 80 },
+    { "label": "CI/CD + infra",     "value": 75 },
+    { "label": "AI QA tooling",     "value": 82 },
+    { "label": "JavaScript",        "value": 78 },
+    { "label": "Java",              "value": 72 }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "_comment": "Featured repos, in README order. Stars, forks and language come live from the API on every run; the description here overrides the repo's GitHub description, and an optional title replaces a long repo name on the card. A repo that is private or missing is skipped.",
+  "projects": [
+    {
+      "repo": "AutoZen-Unified-Testing-Framework-for-Web-Automation",
+      "title": "AutoZen",
+      "description": "A modular hybrid framework for parallel cross-browser testing with Selenium, TestNG and Docker.",
+      "language": "Java"
+    },
+    {
+      "repo": "portfolio",
+      "description": "My portfolio site: plain HTML, CSS and JavaScript, with an avatar that lip-syncs to my recorded intro."
+    },
+    {
+      "repo": "Emotion-Detection-From-Text",
+      "title": "Emotion Detection From Text",
+      "description": "A machine learning model that reads the emotion behind a text message or a piece of feedback."
+    }
+  ]
+}
